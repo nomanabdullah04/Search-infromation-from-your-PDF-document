@@ -1,13 +1,13 @@
 streamlit
+python-dotenv
 langchain
 langchain-core
+langchain-classic
 langchain-community
 langchain-groq
+langchain-chroma
+chromadb
 langchain-text-splitters
 langchain-huggingface
 sentence-transformers
-faiss-cpu
 pypdf
-tavily-python
-langsmith
-python-dotenv
