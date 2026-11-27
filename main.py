@@ -1,5 +1,4 @@
 import os
-from dotenv import load_dotenv
 import streamlit as st
 from langchain_community.vectorstores import FAISS
 from langchain_groq import ChatGroq
@@ -16,7 +15,6 @@ from style import apply_custom_theme, render_footer
 
 st.set_page_config(page_title="Nexus Lab | PDF Chat", page_icon="⚡", layout="centered")
 apply_custom_theme()
-load_dotenv()
 
 @st.cache_resource
 def get_embeddings():
