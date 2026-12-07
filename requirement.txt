@@ -28,3 +28,9 @@ unstructured
 validators==0.28.1
 wikipedia
 youtube-transcript-api
+numexpr
+huggingface_hub
+langchain-huggingface
+streamlit
+pypdf
+langchain-community
